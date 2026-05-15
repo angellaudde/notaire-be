@@ -1,0 +1,13 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.idea/
+.vscode/
+
+# Internal audit / draft material — never publish
+_DRAFT_NOTES.md
+ASSESSMENT.md
+_review*/
