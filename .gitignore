@@ -1,11 +1,16 @@
-# OS / editor cruft
+# OS / editor noise
 .DS_Store
 Thumbs.db
-desktop.ini
+Desktop.ini
 *~
-*.swp
+.*.swp
 .idea/
 .vscode/
+
+# Build artifacts (the release zip is attached to GitHub Releases, not committed)
+*.zip
+*.skill
+_publish/
 
 # Internal audit / draft material — never publish
 _DRAFT_NOTES.md

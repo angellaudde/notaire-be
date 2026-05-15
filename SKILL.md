@@ -123,13 +123,13 @@ Selon le domaine de la question, consulter le fichier de référence corresponda
 
 | Domaine de la question | Fichier à lire |
 |---|---|
-| Vente immobilière, compromis, acte authentique, droits d'enregistrement, abattement habitation propre | `immobilier.md` |
-| Succession, héritage, déclaration de succession, droits de succession, réserve héréditaire, partage | `succession-donation.md` |
-| Donation entre vifs, donation mobilière (banale ou enregistrée), donation immobilière, pacte successoral | `succession-donation.md` |
-| Contrat de mariage, séparation de biens, communauté, cohabitation légale, divorce et partage | `regime-matrimonial.md` |
-| Constitution de société (SRL, SA, SC), cession de parts, modification de statuts, dissolution | `societes-csa.md` |
-| Calcul détaillé des honoraires du notaire, structure des frais, recherches hypothécaires, frais administratifs | `frais-notaire.md` |
-| Procuration authentique, mandat hypothécaire, testament, déclaration anticipée, acte de notoriété | `divers.md` |
+| Vente immobilière, compromis, acte authentique, droits d'enregistrement, abattement habitation propre | `references/immobilier.md` |
+| Succession, héritage, déclaration de succession, droits de succession, réserve héréditaire, partage | `references/succession-donation.md` |
+| Donation entre vifs, donation mobilière (banale ou enregistrée), donation immobilière, pacte successoral | `references/succession-donation.md` |
+| Contrat de mariage, séparation de biens, communauté, cohabitation légale, divorce et partage | `references/regime-matrimonial.md` |
+| Constitution de société (SRL, SA, SC), cession de parts, modification de statuts, dissolution | `references/societes-csa.md` |
+| Calcul détaillé des honoraires du notaire, structure des frais, recherches hypothécaires, frais administratifs | `references/frais-notaire.md` |
+| Procuration authentique, mandat hypothécaire, testament, déclaration anticipée, acte de notoriété | `references/divers.md` |
 
 Si la question chevauche plusieurs domaines (cas fréquent : donation immobilière en couple), lire les deux références pertinentes avant de répondre.
 
